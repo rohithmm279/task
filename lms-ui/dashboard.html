@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS - Dashboard</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="dashboard.html" class="header-brand">📚 LMS</a>
+      <nav class="header-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="profile.html">Profile</a>
+        <button id="themeToggle" class="theme-toggle-btn" title="Toggle Theme">🌙</button>
+        <button id="menuToggle" class="menu-toggle-btn" title="Toggle Menu">☰</button>
+        <a href="index.html" style="color: var(--white); text-decoration: none; margin-left: 1rem;">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="main-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+          <a href="dashboard.html" class="sidebar-menu-link active">📊 Dashboard</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="courses.html" class="sidebar-menu-link">📖 Courses</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="assignments.html" class="sidebar-menu-link">📝 Assignments</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="profile.html" class="sidebar-menu-link">👤 Profile</a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+      <!-- Alert Container -->
+      <div id="alertContainer"></div>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Dashboard</h1>
+        <p>Welcome back! Here's an overview of your progress.</p>
+      </div>
+
+      <!-- Dashboard Statistics -->
+      <section>
+        <h2 style="margin-bottom: 1.5rem;">Statistics</h2>
+        <div class="dashboard-cards" id="dashboardCards">
+          <!-- Cards will be inserted by JavaScript -->
+        </div>
+      </section>
+
+      <!-- Recent Assignments -->
+      <section>
+        <h2 style="margin-bottom: 1.5rem;">Recent Assignments</h2>
+        <div class="assignments-container" id="recentAssignments">
+          <!-- Assignments will be inserted by JavaScript -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 University Learning Management System. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/theme.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

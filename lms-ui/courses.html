@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS - Courses</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="dashboard.html" class="header-brand">📚 LMS</a>
+      <nav class="header-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="profile.html">Profile</a>
+        <button id="themeToggle" class="theme-toggle-btn" title="Toggle Theme">🌙</button>
+        <button id="menuToggle" class="menu-toggle-btn" title="Toggle Menu">☰</button>
+        <a href="index.html" style="color: var(--white); text-decoration: none; margin-left: 1rem;">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="main-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+          <a href="dashboard.html" class="sidebar-menu-link">📊 Dashboard</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="courses.html" class="sidebar-menu-link active">📖 Courses</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="assignments.html" class="sidebar-menu-link">📝 Assignments</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="profile.html" class="sidebar-menu-link">👤 Profile</a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+      <!-- Alert Container -->
+      <div id="alertContainer"></div>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>Courses</h1>
+        <p>Browse and manage your enrolled courses.</p>
+      </div>
+
+      <!-- Filter Options -->
+      <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        <button class="btn btn-primary" data-filter="all" style="cursor: pointer;">All Courses</button>
+        <button class="btn btn-secondary" data-filter="active" style="cursor: pointer;">Active</button>
+        <button class="btn btn-secondary" data-filter="completed" style="cursor: pointer;">Completed</button>
+      </div>
+
+      <!-- Courses Container -->
+      <section>
+        <div class="courses-container" id="coursesContainer">
+          <!-- Course cards will be inserted by JavaScript -->
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 University Learning Management System. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/theme.js"></script>
+  <script src="js/courses.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LMS - Profile</title>
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="header-container">
+      <a href="dashboard.html" class="header-brand">📚 LMS</a>
+      <nav class="header-nav">
+        <a href="dashboard.html">Dashboard</a>
+        <a href="courses.html">Courses</a>
+        <a href="assignments.html">Assignments</a>
+        <a href="profile.html">Profile</a>
+        <button id="themeToggle" class="theme-toggle-btn" title="Toggle Theme">🌙</button>
+        <button id="menuToggle" class="menu-toggle-btn" title="Toggle Menu">☰</button>
+        <a href="index.html" style="color: var(--white); text-decoration: none; margin-left: 1rem;">Logout</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Layout -->
+  <div class="main-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <ul class="sidebar-menu">
+        <li class="sidebar-menu-item">
+          <a href="dashboard.html" class="sidebar-menu-link">📊 Dashboard</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="courses.html" class="sidebar-menu-link">📖 Courses</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="assignments.html" class="sidebar-menu-link">📝 Assignments</a>
+        </li>
+        <li class="sidebar-menu-item">
+          <a href="profile.html" class="sidebar-menu-link active">👤 Profile</a>
+        </li>
+      </ul>
+    </aside>
+
+    <!-- Content -->
+    <main class="content">
+      <!-- Alert Container -->
+      <div id="alertContainer"></div>
+
+      <!-- Page Header -->
+      <div class="page-header">
+        <h1>My Profile</h1>
+        <p>Manage your profile information.</p>
+      </div>
+
+      <!-- Profile Container -->
+      <div class="profile-container">
+        <!-- Profile Sidebar -->
+        <div class="profile-sidebar">
+          <div class="profile-avatar" id="profileAvatar">👤</div>
+          <h2 class="profile-name" id="profileName">John Doe</h2>
+          <p class="profile-role" id="profileRole">Student</p>
+          <button id="editProfileBtn" class="btn btn-primary" style="width: 100%;">Edit Profile</button>
+          <button id="saveProfileBtn" class="btn btn-success" style="width: 100%; display: none; margin-top: 0.5rem;">Save Changes</button>
+          <button id="cancelProfileBtn" class="btn btn-secondary" style="width: 100%; display: none; margin-top: 0.5rem;">Cancel</button>
+        </div>
+
+        <!-- Profile Content -->
+        <div class="profile-content">
+          <!-- Personal Information Section -->
+          <div class="profile-section">
+            <h3 class="profile-section-title">Personal Information</h3>
+            
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">First Name</label>
+                <div class="profile-info-value" id="firstNameDisplay">John</div>
+                <input type="text" id="firstName" value="John" style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">Last Name</label>
+                <div class="profile-info-value" id="lastNameDisplay">Doe</div>
+                <input type="text" id="lastName" value="Doe" style="display: none;" class="form-control">
+              </div>
+            </div>
+
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">Email</label>
+                <div class="profile-info-value" id="emailDisplay">john.doe@university.edu</div>
+                <input type="email" id="email" value="john.doe@university.edu" style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">Phone</label>
+                <div class="profile-info-value" id="phoneDisplay">+1 (555) 123-4567</div>
+                <input type="text" id="phone" value="+1 (555) 123-4567" style="display: none;" class="form-control">
+              </div>
+            </div>
+          </div>
+
+          <!-- Academic Information Section -->
+          <div class="profile-section">
+            <h3 class="profile-section-title">Academic Information</h3>
+            
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">Student ID</label>
+                <div class="profile-info-value" id="studentIdDisplay">STU-2024-1234</div>
+                <input type="text" id="studentId" value="STU-2024-1234" disabled style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">Program</label>
+                <div class="profile-info-value" id="programDisplay">Computer Science</div>
+                <input type="text" id="program" value="Computer Science" style="display: none;" class="form-control">
+              </div>
+            </div>
+
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">Year</label>
+                <div class="profile-info-value" id="yearDisplay">2nd Year</div>
+                <input type="text" id="year" value="2nd Year" style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">GPA</label>
+                <div class="profile-info-value" id="gpaDisplay">3.85</div>
+                <input type="number" id="gpa" value="3.85" step="0.01" style="display: none;" class="form-control">
+              </div>
+            </div>
+          </div>
+
+          <!-- Contact Information Section -->
+          <div class="profile-section">
+            <h3 class="profile-section-title">Contact & Address</h3>
+            
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">Address</label>
+                <div class="profile-info-value" id="addressDisplay">123 Main Street, City, State 12345</div>
+                <input type="text" id="address" value="123 Main Street, City, State 12345" style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">City</label>
+                <div class="profile-info-value" id="cityDisplay">Anytown</div>
+                <input type="text" id="city" value="Anytown" style="display: none;" class="form-control">
+              </div>
+            </div>
+
+            <div class="profile-info">
+              <div class="profile-info-group">
+                <label class="profile-info-label">State</label>
+                <div class="profile-info-value" id="stateDisplay">CA</div>
+                <input type="text" id="state" value="CA" style="display: none;" class="form-control">
+              </div>
+              <div class="profile-info-group">
+                <label class="profile-info-label">ZIP Code</label>
+                <div class="profile-info-value" id="zipDisplay">12345</div>
+                <input type="text" id="zip" value="12345" style="display: none;" class="form-control">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2026 University Learning Management System. All rights reserved.</p>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/theme.js"></script>
+  <script src="js/profile.js"></script>
+</body>
+</html>
